@@ -1,0 +1,19 @@
+- [ ]  **step01  :** Il existe une base de données contenant au moins les 4 tables suivantes : `advertisements`, `entreprises`, `personnes`, `demandes`.
+- [ ]  **step02 : Une page HTML/CSS présente plusieurs offres d'emploi avec un titre, une description, un bouton « en savoir plus ».**
+- [ ]  **step03 : Un bouton « en savoir plus » permet d'afficher toutes les informations relatives à l'annonce sans recharger la page ,ni afficher de fenêtre contextuelle.**
+- [ ]  **step04-button : Les données affichées via le bouton « en savoir plus » sont récupérées de manière dynamique.**
+- [ ]  **step04-api_verbs :** L'API utilise les vers HTTP appropriés (`GET`, `POST`, `PUT`, `DELETE`).
+- [ ]  **step04-api_routing : La convention de routage de l'API est OK**
+- [ ]  **step05 : Chaque annonce comporte un bouton « Postuler » qui ouvre un formulaire permettant de saisir des informations personnelles et d'envoyer un message.**
+- [ ]  **step06-account : Il y a une page pour créer/modifier un compte**
+- [ ]  **step06-connection : There is a functional connection page**
+- [ ]  **step06-autofill : Les informations personnelles des utilisateurs identifiés sont automatiquement remplies pour les demandes d'emploi.**
+- [ ]  **step07-access : L'accès à la page d'administration est restreint**
+- [ ]  **step07-adminR : La page d'administration liste tous les enregistrements du tableau**
+- [ ]  **step07-adminCUD : Tout enregistrement peut être créé, mis à jour ou supprimé sur la page d'administration.**
+- [ ]  **step08 : Le site est beau, mais il devient laid après avoir désactivé toutes les feuilles de style CSS.**
+- [ ]  **functional-delivery : livraison fonctionnelle**
+- [ ]  **ux_ui : La livraison offre une bonne expérience à ses utilisateurs**
+- [ ]  **documentation : Un README est fourni et le projet est documenté pour aider les nouveaux arrivants à le comprendre facilement.**
+- [ ]  **presentation : Le projet est présenté de manière professionnelle à l'aide d'un support pertinent (diapositives et/ou démo)**
+- [ ]  **perfection : L'étudiant obtient toutes les réalisations spécifiques du projet**
