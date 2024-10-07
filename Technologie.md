@@ -8,8 +8,8 @@
 ### -- x -- x --
 
 my-job-board/
-├── backend/              # Express server
-│   ├── controllers/      # Handle requests
+├── backend/              # Express server \n
+│   ├── controllers/      # Handle requests \n
 │   ├── models/           # Database models
 │   ├── routes/           # API routes
 │   ├── middleware/       # Middleware functions
