@@ -1,5 +1,5 @@
 # FRONT-END
-### Vue.js x TyepScript x tallwind.css
+### Next.js x TyepScript x tallwind.css
 
 
 
